@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Entrar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    
+    <div id="login-screen">
+      <h1>Entrar</h1>
+      <p class="subtitle">Acesse sua conta para continuar</p>
+
+      <div class="feedback-message error" id="login-error">E-mail ou senha inválidos.</div>
+
+      <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" placeholder="usuario@dominio.com" />
+        <small>Use um e-mail válido</small>
+      </div>
+
+      <div class="form-group">
+        <div class="label-row">
+          <label for="senha">Senha</label>
+          <a class="forgot-password" href="#">Esqueci minha senha</a>
+        </div>
+        <input type="password" id="senha" placeholder="••••••" />
+        <small>Mínimo de 6 caracteres</small>
+      </div>
+
+      <button class="btn btn-primary" id="btn-entrar">Entrar</button>
+      <button class="btn btn-secondary">Criar conta</button>
+
+      <p class="footer-text">Protegido por reCAPTCHA e sujeito aos Termos de Uso</p>
+    </div>
+
+    <div id="welcome-screen" class="hidden">
+      <h1>Bem-vindo!</h1>
+      <p class="subtitle" id="user-greeting">Olá, usuário.</p>
+      <div style="margin: 30px 0;">
+        <span style="font-size: 50px;">🎉</span>
+      </div>
+      <p>Login realizado com sucesso.</p>
+      <button class="btn btn-secondary" onclick="location.reload()">Sair</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script> 
+</body>
+</html>
